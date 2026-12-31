@@ -9,4 +9,4 @@ I train neural networks systems and agents
 - [`smolgrad`](https://github.com/tdizhere/smolgrad) — Minimal PyTorch-style autograd engine from scratch
 - [`tlang`](https://github.com/tdizhere/tlang) — Lightweight interpreter for executable algorithm pseudocode
 
-**Focus** · PyTorch · C / CUDA · Transformers · Systems · Agents · Web Dev · Principal engineering  · Harness engineering ·  [Hugging Face](https://huggingface.co/tdizhere)
+**Focus** · PyTorch · C / CUDA · Transformers · Systems · Agents · Web Dev · Principle engineering  · Harness engineering ·  [Hugging Face](https://huggingface.co/tdizhere)
